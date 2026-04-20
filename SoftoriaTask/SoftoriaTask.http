@@ -1,0 +1,6 @@
+@SoftoriaTask_HostAddress = http://localhost:5152
+
+GET {{SoftoriaTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

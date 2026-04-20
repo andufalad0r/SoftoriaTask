@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="D:/task/SoftoriaTask/SoftoriaTask.Application/SoftoriaTask.Application.csproj" />
+  <Project Path="D:/task/SoftoriaTask/SoftoriaTask.Domain/SoftoriaTask.Domain.csproj" />
+  <Project Path="D:/task/SoftoriaTask/SoftoriaTask.Infrastructure/SoftoriaTask.Infrastructure.csproj" />
+  <Project Path="D:/task/SoftoriaTask/SoftoriaTask/SoftoriaTask.csproj" />
+</Solution>
